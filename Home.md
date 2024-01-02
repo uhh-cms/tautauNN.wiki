@@ -1,6 +1,6 @@
 ```mermaid
 graph TD
-    training01
+    training01("Training<br/><span style="font-size:12px;">fold=0, seed=1</span>")
     training0X
     training0N
 
